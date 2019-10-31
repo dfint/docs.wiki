@@ -1,4 +1,3 @@
-## [<< Home](Home)
 # Como aplicar la traducción de transifex al dwarf fortress.exe
 
 ## Instalación de Python 3:

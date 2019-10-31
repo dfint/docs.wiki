@@ -14,21 +14,8 @@ To apply translation to the game it's recommended to use **[df-translation-clien
 * Como aplicar la traducción de Transifex a los archivos de texto
     * Como descomprimir los archivos de texto (ayuda, algunos mensajes del juego, etc.)
 
-# Technical information
+# [Technical information](../Technical-Information)
 
-## Project parts:
 
-* **[dfrus-py](/dfint/dfrus-py)** - patching utility for hardcoded strings + some usefull toolkit. [**Some documentation**](../dfrus-py). Language: Python 3.4.
-* **[stringdumps](/dfint/stringdumps)** - lists of hardcoded strings of DF versions from 0.34.10 through *[the most recent DF version number]* used as templates for translation.
-* **[dfrus patch](/dfint/dfrus-old)** for hardcoded strings. Language: OpenEuphoria 4.0.5. **No longer supported.**
-* Changetext project group:
-    * **[Fake_ttf.dll](/dfint/fake_ttf.dll)** - proxy dll, which intercepts text passed from Dwarf Fortress.exe to SDL_ttf.dll and redirects it to changetext.dll. Language: Assembly (fasm)
-    * **[changetext.dll](/dfint/changetextpy)** - utility library which changes a text passed to it from Fake_ttf.dll using external script in Python - changetext.py. Language: C.
-    * **[changetext.py](/dfint/changetextpy_script)** - the script which refines Russian tranlsation (word order, inclination, etc.). Language: Python 3.4.
-* Manual patches:
-    * **[df-manager](/dfint/df-manager)** - rewritten in Assembly and changed version of `standardstringentry()` function, other patches related to search in the DF manager.
-    * **[addcoloredst-temp](/dfint/addcoloredst-temp)** - rewritten in Assembly version of `addcoloredst()` function - changed to use `addst()` function instead of using `addchar()` (in order to output text on "Thoughts and Prefences" and similar screens with ttf font).
-* **[dfgettext](/dfint/df-gettext-toolkit)** - a set of tools which are used to convert parts of files being translated to the [GNU gettext](http://www.gnu.org/software/gettext/) format and aback. Helps make translation with the specialized tools both offline (like [poedit](http://poedit.net/)) and online (like [transifex.com](http://transifex.com/)).
-* **[www.transifex.com/dwarf-fortress-translation/dwarf-fortress/](https://www.transifex.com/dwarf-fortress-translation/dwarf-fortress/)** - a place where we perform translation.
 
 ***TODO:*** add separate documentation pages for dfgettext, manual patching.

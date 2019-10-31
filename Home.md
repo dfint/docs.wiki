@@ -28,7 +28,7 @@ To apply translation to the game it's recommended to use **[df-translation-clien
 * Manual patches:
     * **[df-manager](/dfint/df-manager)** - rewritten in Assembly and changed version of `standardstringentry()` function, other patches related to search in the DF manager.
     * **[addcoloredst-temp](/dfint/addcoloredst-temp)** - rewritten in Assembly version of `addcoloredst()` function - changed to use `addst()` function instead of using `addchar()` (in order to output text on "Thoughts and Prefences" and similar screens with ttf font).
-* **[dfgettext](/df-gettext-toolkit)** - a set of tools which are used to convert parts of files being translated to the [GNU gettext](http://www.gnu.org/software/gettext/) format and aback. Helps make translation with the specialized tools both offline (like [poedit](http://poedit.net/)) and online (like [transifex.com](http://transifex.com/)).
+* **[dfgettext](/dfint/df-gettext-toolkit)** - a set of tools which are used to convert parts of files being translated to the [GNU gettext](http://www.gnu.org/software/gettext/) format and aback. Helps make translation with the specialized tools both offline (like [poedit](http://poedit.net/)) and online (like [transifex.com](http://transifex.com/)).
 * **[www.transifex.com/dwarf-fortress-translation/dwarf-fortress/](https://www.transifex.com/dwarf-fortress-translation/dwarf-fortress/)** - a place where we perform translation.
 
 ***TODO:*** add separate documentation pages for dfgettext, manual patching.

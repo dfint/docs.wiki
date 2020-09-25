@@ -3,7 +3,7 @@
 ## Python 3 installation
 
 * Download and install Python 3 from the official website: https://www.python.org/downloads/windows/
-* Python 3.4.4 version is preferred, so download and execute `Windows x86 MSI installer` or `Windows x86-64 MSI installer` depending on which Windows version you have. If you are not sure about your Windows version, just download and execute `Windows x86 MSI installer`.
+* Python 3.6  version (or newer) is preferred, so download and execute `Windows x86 MSI installer` or `Windows x86-64 MSI installer` depending on which Windows version you have. If you are not sure about your Windows version, just download and execute `Windows x86 MSI installer`.
 
 ## Downloading translation of the hardcoded strings from the transifex
 

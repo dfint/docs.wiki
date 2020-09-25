@@ -15,7 +15,7 @@
 
 ## Conversion `.po` into `.csv` intermediate format with the appropriate encoding
 
-* Download the whole [df-gettext-toolkit](https://bitbucket.org/dfint/df-gettext-toolkit/) ([**zip**](https://bitbucket.org/dfint/df-gettext-toolkit/get/default.zip)) repository and unpack it into separate directory.
+* Download the whole [df-gettext-toolkit](https://github.com/dfint/df-gettext-toolkit/) ([**zip**](https://github.com/dfint/df-gettext-toolkit/archive/develop.zip)) repository and unpack it into separate directory.
 * Place there the `.po` file, which you've downloaded in the previous section.
 * Run the following command from a command line from the directory, where you unpacked the `df-gettext-toolkit` zip archive:
   
@@ -30,7 +30,7 @@ Notes:
 
 ## Apply translation to the Dwarf Fortress executable
 
-* Like in the previous section, download the whole [dfrus-py](https://bitbucket.org/dfint/dfrus-py/) ([**zip**](https://bitbucket.org/dfint/dfrus-py/get/develop.zip)) repository and unpack it into separate directory.
+* Like in the previous section, download the whole [dfrus](https://github.com/dfint/dfrus/) ([**zip**](https://github.com/dfint/dfrus/archive/develop.zip)) repository and unpack it into a separate directory.
 * Place `dictionary.csv` file you've got in the previous section into that directory
 * Run the following command from a command line:
 
@@ -41,7 +41,7 @@ python dfrus.py -p "d:\Games\df_42_06_win_s\Dwarf Fortress.exe" -d dictionary.cs
 Notes:
 
 * `"d:\...\Dwarf Fortress.exe"` must be replaced with the actual path to the Dwarf Fortress executable. The new (translated) executable will be created in the same directory with the name `Dwarf Fortress Patched.exe`.
-* `cp850` must be replaced with the dos-codepage which supports your language (you can consult with [this](http://www.kostis.net/charsets/trans130/cpdos.htm) page). Currently supported codepages are: `cp737` (Greek), `cp850` (Multilingual - Latin 1), `cp860` (Portugal), `cp866` (DOS Cyrillic), `cp1251` (Windows Cyrillic). If codepage of your language is not supported you can send me a message with your request (see contacts in the bottom of this page).
+* `cp850` must be replaced with the dos-codepage which supports your language (you can consult with [this](http://www.kostis.net/charsets/trans130/cpdos.htm) page). Currently supported codepages are: `cp737` (Greek), `cp850` (Multilingual - Latin 1), `cp860` (Portugal), `cp866` (DOS Cyrillic), `cp1251` (Windows Cyrillic). If codepage of your language is not supported you can send me a message with your request (see contacts at the bottom of this page).
 
 ## The last preparations and running the game
 

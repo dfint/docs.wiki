@@ -20,7 +20,7 @@
 * Run the following command from a command line from the directory, where you unpacked the `df-gettext-toolkit` zip archive:
   
 ```
-python po2csv.py po-filename.po dictionary.csv
+python -m df_gettext_toolkit.po2csv po-filename.po dictionary.csv
 ```
   
 Notes:
@@ -35,7 +35,7 @@ Notes:
 * Run the following command from a command line:
 
 ```
-python dfrus.py -p "d:\Games\df_42_06_win_s\Dwarf Fortress.exe" -d dictionary.csv --codepage cp850
+python -m dfrus.dfrus -p "d:\Games\df_42_06_win_s\Dwarf Fortress.exe" -d dictionary.csv --codepage cp850
 ```
 
 Notes:

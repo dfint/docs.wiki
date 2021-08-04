@@ -14,4 +14,4 @@ To apply translation to the game it's recommended to use **[df-translation-clien
 * Como aplicar la traducción de Transifex a los archivos de texto
     * Como descomprimir los archivos de texto (ayuda, algunos mensajes del juego, etc.)
 
-## [Info on repositories (project parts)](Info on repositories)
+## [Info on repositories (project parts)](Info-on-repositories)

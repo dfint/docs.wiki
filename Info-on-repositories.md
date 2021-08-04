@@ -16,9 +16,8 @@
 
 ### Manual patches
 
-[![df-manager](https://github-readme-stats.vercel.app/api/pin/?username=dfint&repo=df-manager)](/dfint/df-manager)
-
-[![addcoloredst](https://github-readme-stats.vercel.app/api/pin/?username=dfint&repo=addcoloredst)](/dfint/addcoloredst)
+|[![df-manager](https://github-readme-stats.vercel.app/api/pin/?username=dfint&repo=df-manager)](/dfint/df-manager)|[![addcoloredst](https://github-readme-stats.vercel.app/api/pin/?username=dfint&repo=addcoloredst)](/dfint/addcoloredst)|
+|-|-|
 
 ### Data
 

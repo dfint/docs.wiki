@@ -1,5 +1,3 @@
-## Project parts:
-
 ### Executable patching
 
 |[![dfrus](https://github-readme-stats.vercel.app/api/pin/?username=dfint&repo=dfrus)](/dfint/dfrus)|[![dfrus64](https://github-readme-stats.vercel.app/api/pin/?username=dfint&repo=dfrus64)](/dfint/dfrus64)|[![dfrus-old](https://github-readme-stats.vercel.app/api/pin/?username=dfint&repo=dfrus-old)](/dfint/dfrus-old)|

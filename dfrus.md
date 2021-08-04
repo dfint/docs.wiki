@@ -1,4 +1,4 @@
-# [dfrus-py](/dfint/dfrus-py) subproject files:
+# [dfrus](/dfint/dfrus) subproject files:
 Language: Python 3
 ## Executable modules
 * **dfrus.py** - a script intended to be replacement of the `dfrus034.exe`/`dfint.exe`. Now it more or less functional, but needs more testing. Usage examples will be added soon.
